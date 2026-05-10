@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Registrations"
+        android:id="@+id/txthead"
+        android:textSize="25sp"
+        android:textAlignment="center"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/edtname"
+        android:inputType="textPersonName"
+        android:hint="Enter Your Name:"
+        android:layout_below="@+id/txthead"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/edtaddr"
+        android:inputType="textMultiLine"
+        android:hint="Enter Your Address:"
+        android:layout_below="@+id/edtname"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/edtphn"
+        android:inputType="phone"
+        android:hint="Enter Your Phone Number:"
+        android:layout_below="@+id/edtaddr"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/edtemail"
+        android:inputType="textEmailAddress"
+        android:hint="Enter Your Mail ID:"
+        android:layout_below="@+id/edtphn"/>
+</RelativeLayout>
